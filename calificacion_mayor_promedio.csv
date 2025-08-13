@@ -1,0 +1,452 @@
+curso_id,nombre_materia,nombre_estudiante,calificacion,ranking,promedio,flag1
+2035,Administracion de Proyectos,Vania Castellanos Juarez,10,1,7.153846153846154,1
+2035,Administracion de Proyectos,Nico Verdugo Blanes,9,2,7.153846153846154,1
+2035,Administracion de Proyectos,David Romero Mendoza,9,2,7.153846153846154,1
+2035,Administracion de Proyectos,Alberto Herrera Cortez,8,3,7.153846153846154,1
+2035,Administracion de Proyectos,Kike Vicens Bou,8,3,7.153846153846154,1
+2001,Algebra ,Carlos Juarez David,10,1,7.67741935483871,1
+2001,Algebra ,Fanny Rojas Tello,10,1,7.67741935483871,1
+2001,Algebra ,Javier Cruz Rojas,10,1,7.67741935483871,1
+2001,Algebra ,Karina Matamoroz,10,1,7.67741935483871,1
+2001,Algebra ,Rafael Alejandro Ramirez Contreras,9,2,7.67741935483871,1
+2001,Algebra ,Maria Barriga Sandoval,9,2,7.67741935483871,1
+2001,Algebra ,Alberto Herrera Cortez,9,2,7.67741935483871,1
+2001,Algebra ,Diego Luz Alvares,9,2,7.67741935483871,1
+2001,Algebra ,Ruben Arturo Hernandez Rosas,9,2,7.67741935483871,1
+2001,Algebra ,Lupita de Esteban,9,2,7.67741935483871,1
+2001,Algebra ,Jorge Jimenez Palma,8,3,7.67741935483871,1
+2001,Algebra ,Alexdr Nikolenko,8,3,7.67741935483871,1
+2001,Algebra ,Christian Oliva Jimenez,8,3,7.67741935483871,1
+2001,Algebra ,Juliana Jodar,8,3,7.67741935483871,1
+2001,Algebra ,Adelina Garcia Sanchez,8,3,7.67741935483871,1
+2001,Algebra ,Nico Verdugo Blanes,8,3,7.67741935483871,1
+2001,Algebra ,Wilfredo Corominas Zabala,8,3,7.67741935483871,1
+2001,Algebra ,David Romero Mendoza,8,3,7.67741935483871,1
+2001,Algebra ,Daiara Saldana,8,3,7.67741935483871,1
+2006,Algebra Lineal ,Ruben Arturo Hernandez Rosas,10,1,7.466666666666667,1
+2006,Algebra Lineal ,Carlos Juarez David,10,1,7.466666666666667,1
+2006,Algebra Lineal ,Hugo Martinez Martinez,10,1,7.466666666666667,1
+2006,Algebra Lineal ,Javier Aguirre Cruz,10,1,7.466666666666667,1
+2006,Algebra Lineal ,Fanny Rojas Tello,10,1,7.466666666666667,1
+2006,Algebra Lineal ,Diego Luz Alvares,10,1,7.466666666666667,1
+2006,Algebra Lineal ,Paulina Arino Portillo,10,1,7.466666666666667,1
+2006,Algebra Lineal ,Jorge Jimenez Palma,9,2,7.466666666666667,1
+2006,Algebra Lineal ,Anastasia Cruz Salazar,9,2,7.466666666666667,1
+2006,Algebra Lineal ,Juan Jose Ballesteros Aguirre,8,3,7.466666666666667,1
+2006,Algebra Lineal ,Alexdr Nikolenko,8,3,7.466666666666667,1
+2006,Algebra Lineal ,Vania Castellanos Juarez,8,3,7.466666666666667,1
+2006,Algebra Lineal ,Kike Vicens Bou,8,3,7.466666666666667,1
+2017,Algoritmos y Estructuras de Datos,Rosalva Vargas,10,1,7.72,1
+2017,Algoritmos y Estructuras de Datos,Javier Aguirre Cruz,10,1,7.72,1
+2017,Algoritmos y Estructuras de Datos,Karina Matamoroz,10,1,7.72,1
+2017,Algoritmos y Estructuras de Datos,Alexandra Navarrete Ramirez,10,1,7.72,1
+2017,Algoritmos y Estructuras de Datos,Fanny Rojas Tello,10,1,7.72,1
+2017,Algoritmos y Estructuras de Datos,Christian Oliva Jimenez,9,2,7.72,1
+2017,Algoritmos y Estructuras de Datos,Maria Barriga Sandoval,9,2,7.72,1
+2017,Algoritmos y Estructuras de Datos,Lupita de Esteban,9,2,7.72,1
+2017,Algoritmos y Estructuras de Datos,David Romero Mendoza,9,2,7.72,1
+2017,Algoritmos y Estructuras de Datos,Rafael Alejandro Ramirez Contreras,9,2,7.72,1
+2017,Algoritmos y Estructuras de Datos,Javier Cruz Rojas,8,3,7.72,1
+2017,Algoritmos y Estructuras de Datos,Dalila Sanmiguel Pedrosa,8,3,7.72,1
+2019,Analisis de Sistemas y Senales,Alexandra Navarrete Ramirez,10,1,7.32,1
+2019,Analisis de Sistemas y Senales,Javier Aguirre Cruz,10,1,7.32,1
+2019,Analisis de Sistemas y Senales,Diego Luz Alvares,10,1,7.32,1
+2019,Analisis de Sistemas y Senales,Vania Castellanos Juarez,9,2,7.32,1
+2019,Analisis de Sistemas y Senales,Alexdr Nikolenko,9,2,7.32,1
+2019,Analisis de Sistemas y Senales,Paulina Arino Portillo,9,2,7.32,1
+2019,Analisis de Sistemas y Senales,Alberto Herrera Cortez,9,2,7.32,1
+2019,Analisis de Sistemas y Senales,Carlos Juarez David,8,3,7.32,1
+2019,Analisis de Sistemas y Senales,Anastasia Cruz Salazar,8,3,7.32,1
+2019,Analisis de Sistemas y Senales,Jorge Jimenez Palma,8,3,7.32,1
+2019,Analisis de Sistemas y Senales,Karina Matamoroz,8,3,7.32,1
+2019,Analisis de Sistemas y Senales,Daiara Saldana,8,3,7.32,1
+2037,Arquitectura de Computadoras,Vania Castellanos Juarez,10,1,7.625,1
+2037,Arquitectura de Computadoras,Alexdr Nikolenko,9,2,7.625,1
+2037,Arquitectura de Computadoras,Diego Luz Alvares,8,3,7.625,1
+2037,Arquitectura de Computadoras,Karina Matamoroz,8,3,7.625,1
+2037,Arquitectura de Computadoras,Jorge Jimenez Palma,8,3,7.625,1
+2033,Bases de Datos ,Rosalva Vargas,10,1,7.923076923076923,1
+2033,Bases de Datos ,Nico Verdugo Blanes,10,1,7.923076923076923,1
+2033,Bases de Datos ,Daiara Saldana,10,1,7.923076923076923,1
+2033,Bases de Datos ,Alberto Herrera Cortez,9,2,7.923076923076923,1
+2033,Bases de Datos ,Diego Luz Alvares,9,2,7.923076923076923,1
+2033,Bases de Datos ,Alexdr Nikolenko,8,3,7.923076923076923,1
+2033,Bases de Datos ,Anastasia Cruz Salazar,8,3,7.923076923076923,1
+2033,Bases de Datos ,Dalila Sanmiguel Pedrosa,8,3,7.923076923076923,1
+2040,Bases de Datos Avanzadas,Kike Vicens Bou,9,1,7.0,1
+2041,Bases de Datos Espaciales,Rosalva Vargas,9,1,7.333333333333333,1
+2002,Calculo Diferencial,Kike Vicens Bou,10,1,7.516129032258064,1
+2002,Calculo Diferencial,Javier Aguirre Cruz,10,1,7.516129032258064,1
+2002,Calculo Diferencial,Paulina Arino Portillo,10,1,7.516129032258064,1
+2002,Calculo Diferencial,Alexdr Nikolenko,10,1,7.516129032258064,1
+2002,Calculo Diferencial,Anastasia Cruz Salazar,10,1,7.516129032258064,1
+2002,Calculo Diferencial,Daiara Saldana,9,2,7.516129032258064,1
+2002,Calculo Diferencial,Diego Luz Alvares,9,2,7.516129032258064,1
+2002,Calculo Diferencial,Juliana Jodar,9,2,7.516129032258064,1
+2002,Calculo Diferencial,Maria Barriga Sandoval,9,2,7.516129032258064,1
+2002,Calculo Diferencial,Fanny Rojas Tello,9,2,7.516129032258064,1
+2002,Calculo Diferencial,Carlos Juarez David,8,3,7.516129032258064,1
+2002,Calculo Diferencial,Rafael Alejandro Ramirez Contreras,8,3,7.516129032258064,1
+2002,Calculo Diferencial,David Romero Mendoza,8,3,7.516129032258064,1
+2002,Calculo Diferencial,Alexandra Navarrete Ramirez,8,3,7.516129032258064,1
+2002,Calculo Diferencial,Eugenio Galan Giron,8,3,7.516129032258064,1
+2002,Calculo Diferencial,Adelina Garcia Sanchez,8,3,7.516129032258064,1
+2007,Calculo Integral,Diego Luz Alvares,10,1,7.433333333333334,1
+2007,Calculo Integral,Calisto Bolanos Bravo,10,1,7.433333333333334,1
+2007,Calculo Integral,Adelina Garcia Sanchez,10,1,7.433333333333334,1
+2007,Calculo Integral,Jorge Jimenez Palma,10,1,7.433333333333334,1
+2007,Calculo Integral,Karina Matamoroz,10,1,7.433333333333334,1
+2007,Calculo Integral,Alexdr Nikolenko,9,2,7.433333333333334,1
+2007,Calculo Integral,Javier Aguirre Cruz,9,2,7.433333333333334,1
+2007,Calculo Integral,Ruben Arturo Hernandez Rosas,9,2,7.433333333333334,1
+2007,Calculo Integral,Paulina Arino Portillo,9,2,7.433333333333334,1
+2007,Calculo Integral,Vania Castellanos Juarez,9,2,7.433333333333334,1
+2007,Calculo Integral,Maria Barriga Sandoval,8,3,7.433333333333334,1
+2007,Calculo Integral,Anastasia Cruz Salazar,8,3,7.433333333333334,1
+2007,Calculo Integral,Kike Vicens Bou,8,3,7.433333333333334,1
+2012,Calculo Vectorial,Diego Luz Alvares,10,1,7.035714285714286,1
+2012,Calculo Vectorial,Maria Barriga Sandoval,10,1,7.035714285714286,1
+2012,Calculo Vectorial,Hugo Martinez Martinez,10,1,7.035714285714286,1
+2012,Calculo Vectorial,Rafael Alejandro Ramirez Contreras,10,1,7.035714285714286,1
+2012,Calculo Vectorial,Fanny Rojas Tello,9,2,7.035714285714286,1
+2012,Calculo Vectorial,David Romero Mendoza,9,2,7.035714285714286,1
+2012,Calculo Vectorial,Anastasia Cruz Salazar,9,2,7.035714285714286,1
+2012,Calculo Vectorial,Dalila Sanmiguel Pedrosa,8,3,7.035714285714286,1
+2012,Calculo Vectorial,Vania Castellanos Juarez,8,3,7.035714285714286,1
+2013,Cinematica y Dinamica,Christian Oliva Jimenez,10,1,7.321428571428571,1
+2013,Cinematica y Dinamica,Alexdr Nikolenko,10,1,7.321428571428571,1
+2013,Cinematica y Dinamica,Anastasia Cruz Salazar,10,1,7.321428571428571,1
+2013,Cinematica y Dinamica,David Romero Mendoza,10,1,7.321428571428571,1
+2013,Cinematica y Dinamica,Ruben Arturo Hernandez Rosas,9,2,7.321428571428571,1
+2013,Cinematica y Dinamica,Rosalva Vargas,9,2,7.321428571428571,1
+2013,Cinematica y Dinamica,Javier Aguirre Cruz,9,2,7.321428571428571,1
+2013,Cinematica y Dinamica,Daiara Saldana,9,2,7.321428571428571,1
+2013,Cinematica y Dinamica,Nico Verdugo Blanes,9,2,7.321428571428571,1
+2013,Cinematica y Dinamica,Carlos Juarez David,9,2,7.321428571428571,1
+2013,Cinematica y Dinamica,Eugenio Galan Giron,8,3,7.321428571428571,1
+2013,Cinematica y Dinamica,Calisto Bolanos Bravo,8,3,7.321428571428571,1
+2025,Circuitos Electricos,Ruben Arturo Hernandez Rosas,10,1,7.56,1
+2025,Circuitos Electricos,Paulina Arino Portillo,10,1,7.56,1
+2025,Circuitos Electricos,David Romero Mendoza,10,1,7.56,1
+2025,Circuitos Electricos,Rafael Alejandro Ramirez Contreras,10,1,7.56,1
+2025,Circuitos Electricos,Dalila Sanmiguel Pedrosa,10,1,7.56,1
+2025,Circuitos Electricos,Lupita de Esteban,9,2,7.56,1
+2025,Circuitos Electricos,Javier Cruz Rojas,9,2,7.56,1
+2025,Circuitos Electricos,Anastasia Cruz Salazar,9,2,7.56,1
+2025,Circuitos Electricos,Diego Luz Alvares,9,2,7.56,1
+2025,Circuitos Electricos,Vania Castellanos Juarez,9,2,7.56,1
+2025,Circuitos Electricos,Christian Oliva Jimenez,8,3,7.56,1
+2025,Circuitos Electricos,Nico Verdugo Blanes,8,3,7.56,1
+2034,Compiladores,Dalila Sanmiguel Pedrosa,10,1,8.153846153846153,1
+2034,Compiladores,Rosalva Vargas,10,1,8.153846153846153,1
+2034,Compiladores,Alexdr Nikolenko,9,2,8.153846153846153,1
+2034,Compiladores,Daiara Saldana,9,2,8.153846153846153,1
+2034,Compiladores,Vania Castellanos Juarez,9,2,8.153846153846153,1
+2034,Compiladores,Kike Vicens Bou,9,2,8.153846153846153,1
+2034,Compiladores,Nico Verdugo Blanes,9,2,8.153846153846153,1
+2038,Computacion Grafica,Rosalva Vargas,10,1,7.615384615384615,1
+2038,Computacion Grafica,Daiara Saldana,9,2,7.615384615384615,1
+2038,Computacion Grafica,Anastasia Cruz Salazar,9,2,7.615384615384615,1
+2038,Computacion Grafica,Nico Verdugo Blanes,9,2,7.615384615384615,1
+2038,Computacion Grafica,Kike Vicens Bou,8,3,7.615384615384615,1
+2038,Computacion Grafica,David Romero Mendoza,8,3,7.615384615384615,1
+2038,Computacion Grafica,Alexdr Nikolenko,8,3,7.615384615384615,1
+2009,Computacion para Ingenierios,Maria Barriga Sandoval,10,1,6.966666666666667,1
+2009,Computacion para Ingenierios,Wilfredo Corominas Zabala,9,2,6.966666666666667,1
+2009,Computacion para Ingenierios,Lupita de Esteban,9,2,6.966666666666667,1
+2009,Computacion para Ingenierios,Alexdr Nikolenko,9,2,6.966666666666667,1
+2009,Computacion para Ingenierios,Alberto Herrera Cortez,9,2,6.966666666666667,1
+2009,Computacion para Ingenierios,Calisto Bolanos Bravo,9,2,6.966666666666667,1
+2009,Computacion para Ingenierios,Adelina Garcia Sanchez,8,3,6.966666666666667,1
+2009,Computacion para Ingenierios,Hugo Martinez Martinez,8,3,6.966666666666667,1
+2009,Computacion para Ingenierios,Eugenio Galan Giron,8,3,6.966666666666667,1
+2009,Computacion para Ingenierios,Juan Jose Ballesteros Aguirre,8,3,6.966666666666667,1
+2009,Computacion para Ingenierios,Fanny Rojas Tello,8,3,6.966666666666667,1
+2009,Computacion para Ingenierios,Jorge Jimenez Palma,8,3,6.966666666666667,1
+2009,Computacion para Ingenierios,Daiara Saldana,8,3,6.966666666666667,1
+2005,Cultura y Comunicacion,Maria Barriga Sandoval,10,1,7.67741935483871,1
+2005,Cultura y Comunicacion,Paulina Arino Portillo,10,1,7.67741935483871,1
+2005,Cultura y Comunicacion,Calisto Bolanos Bravo,10,1,7.67741935483871,1
+2005,Cultura y Comunicacion,David Romero Mendoza,10,1,7.67741935483871,1
+2005,Cultura y Comunicacion,Hugo Martinez Martinez,10,1,7.67741935483871,1
+2005,Cultura y Comunicacion,Carlos Juarez David,9,2,7.67741935483871,1
+2005,Cultura y Comunicacion,Anastasia Cruz Salazar,9,2,7.67741935483871,1
+2005,Cultura y Comunicacion,Alexdr Nikolenko,9,2,7.67741935483871,1
+2005,Cultura y Comunicacion,Karina Matamoroz,9,2,7.67741935483871,1
+2005,Cultura y Comunicacion,Adelina Garcia Sanchez,9,2,7.67741935483871,1
+2005,Cultura y Comunicacion,Javier Aguirre Cruz,9,2,7.67741935483871,1
+2005,Cultura y Comunicacion,Wilfredo Corominas Zabala,9,2,7.67741935483871,1
+2005,Cultura y Comunicacion,Diego Luz Alvares,8,3,7.67741935483871,1
+2005,Cultura y Comunicacion,Dalila Sanmiguel Pedrosa,8,3,7.67741935483871,1
+2005,Cultura y Comunicacion,Kike Vicens Bou,8,3,7.67741935483871,1
+2005,Cultura y Comunicacion,Vania Castellanos Juarez,8,3,7.67741935483871,1
+2026,Diseno de Sistemas Digitales,Nico Verdugo Blanes,10,1,7.76,1
+2026,Diseno de Sistemas Digitales,Javier Aguirre Cruz,10,1,7.76,1
+2026,Diseno de Sistemas Digitales,Fanny Rojas Tello,10,1,7.76,1
+2026,Diseno de Sistemas Digitales,David Romero Mendoza,10,1,7.76,1
+2026,Diseno de Sistemas Digitales,Wilfredo Corominas Zabala,10,1,7.76,1
+2026,Diseno de Sistemas Digitales,Daiara Saldana,9,2,7.76,1
+2026,Diseno de Sistemas Digitales,Kike Vicens Bou,9,2,7.76,1
+2026,Diseno de Sistemas Digitales,Lupita de Esteban,9,2,7.76,1
+2026,Diseno de Sistemas Digitales,Alberto Herrera Cortez,9,2,7.76,1
+2026,Diseno de Sistemas Digitales,Anastasia Cruz Salazar,9,2,7.76,1
+2026,Diseno de Sistemas Digitales,Diego Luz Alvares,8,3,7.76,1
+2026,Diseno de Sistemas Digitales,Jorge Jimenez Palma,8,3,7.76,1
+2026,Diseno de Sistemas Digitales,Rafael Alejandro Ramirez Contreras,8,3,7.76,1
+2026,Diseno de Sistemas Digitales,Ruben Arturo Hernandez Rosas,8,3,7.76,1
+2026,Diseno de Sistemas Digitales,Dalila Sanmiguel Pedrosa,8,3,7.76,1
+2029,Dispositivos y Circuitos Electricos,David Romero Mendoza,10,1,7.55,1
+2029,Dispositivos y Circuitos Electricos,Maria Barriga Sandoval,10,1,7.55,1
+2029,Dispositivos y Circuitos Electricos,Kike Vicens Bou,10,1,7.55,1
+2029,Dispositivos y Circuitos Electricos,Alexdr Nikolenko,10,1,7.55,1
+2029,Dispositivos y Circuitos Electricos,Vania Castellanos Juarez,9,2,7.55,1
+2029,Dispositivos y Circuitos Electricos,Dalila Sanmiguel Pedrosa,9,2,7.55,1
+2029,Dispositivos y Circuitos Electricos,Karina Matamoroz,8,3,7.55,1
+2029,Dispositivos y Circuitos Electricos,Alberto Herrera Cortez,8,3,7.55,1
+2029,Dispositivos y Circuitos Electricos,Rosalva Vargas,8,3,7.55,1
+2029,Dispositivos y Circuitos Electricos,Ruben Arturo Hernandez Rosas,8,3,7.55,1
+2011,Ecuaciones Diferenciales,Nico Verdugo Blanes,10,1,7.357142857142857,1
+2011,Ecuaciones Diferenciales,Alexandra Navarrete Ramirez,10,1,7.357142857142857,1
+2011,Ecuaciones Diferenciales,Lupita de Esteban,9,2,7.357142857142857,1
+2011,Ecuaciones Diferenciales,Daiara Saldana,9,2,7.357142857142857,1
+2011,Ecuaciones Diferenciales,Javier Cruz Rojas,9,2,7.357142857142857,1
+2011,Ecuaciones Diferenciales,Fanny Rojas Tello,9,2,7.357142857142857,1
+2011,Ecuaciones Diferenciales,Eugenio Galan Giron,9,2,7.357142857142857,1
+2011,Ecuaciones Diferenciales,Karina Matamoroz,9,2,7.357142857142857,1
+2011,Ecuaciones Diferenciales,Vania Castellanos Juarez,8,3,7.357142857142857,1
+2011,Ecuaciones Diferenciales,Alberto Herrera Cortez,8,3,7.357142857142857,1
+2011,Ecuaciones Diferenciales,Kike Vicens Bou,8,3,7.357142857142857,1
+2011,Ecuaciones Diferenciales,Wilfredo Corominas Zabala,8,3,7.357142857142857,1
+2011,Ecuaciones Diferenciales,Hugo Martinez Martinez,8,3,7.357142857142857,1
+2011,Ecuaciones Diferenciales,David Romero Mendoza,8,3,7.357142857142857,1
+2011,Ecuaciones Diferenciales,Rafael Alejandro Ramirez Contreras,8,3,7.357142857142857,1
+2008,Estatica,Calisto Bolanos Bravo,10,1,7.366666666666667,1
+2008,Estatica,Fanny Rojas Tello,10,1,7.366666666666667,1
+2008,Estatica,Alexandra Navarrete Ramirez,10,1,7.366666666666667,1
+2008,Estatica,Rosalva Vargas,9,2,7.366666666666667,1
+2008,Estatica,Hugo Martinez Martinez,9,2,7.366666666666667,1
+2008,Estatica,Vania Castellanos Juarez,9,2,7.366666666666667,1
+2008,Estatica,Alexdr Nikolenko,9,2,7.366666666666667,1
+2008,Estatica,Javier Cruz Rojas,9,2,7.366666666666667,1
+2008,Estatica,Alberto Herrera Cortez,9,2,7.366666666666667,1
+2008,Estatica,Karina Matamoroz,9,2,7.366666666666667,1
+2008,Estatica,Rafael Alejandro Ramirez Contreras,8,3,7.366666666666667,1
+2008,Estatica,Wilfredo Corominas Zabala,8,3,7.366666666666667,1
+2008,Estatica,Juan Jose Ballesteros Aguirre,8,3,7.366666666666667,1
+2008,Estatica,Jorge Jimenez Palma,8,3,7.366666666666667,1
+2008,Estatica,Carlos Juarez David,8,3,7.366666666666667,1
+2018,Estructura de Programacion de Computadoras,Ruben Arturo Hernandez Rosas,10,1,7.8,1
+2018,Estructura de Programacion de Computadoras,David Romero Mendoza,10,1,7.8,1
+2018,Estructura de Programacion de Computadoras,Rosalva Vargas,10,1,7.8,1
+2018,Estructura de Programacion de Computadoras,Anastasia Cruz Salazar,9,2,7.8,1
+2018,Estructura de Programacion de Computadoras,Daiara Saldana,9,2,7.8,1
+2018,Estructura de Programacion de Computadoras,Jorge Jimenez Palma,9,2,7.8,1
+2018,Estructura de Programacion de Computadoras,Alexdr Nikolenko,9,2,7.8,1
+2018,Estructura de Programacion de Computadoras,Diego Luz Alvares,9,2,7.8,1
+2018,Estructura de Programacion de Computadoras,Alexandra Navarrete Ramirez,9,2,7.8,1
+2018,Estructura de Programacion de Computadoras,Carlos Juarez David,9,2,7.8,1
+2018,Estructura de Programacion de Computadoras,Javier Cruz Rojas,8,3,7.8,1
+2018,Estructura de Programacion de Computadoras,Javier Aguirre Cruz,8,3,7.8,1
+2018,Estructura de Programacion de Computadoras,Maria Barriga Sandoval,8,3,7.8,1
+2018,Estructura de Programacion de Computadoras,Wilfredo Corominas Zabala,8,3,7.8,1
+2018,Estructura de Programacion de Computadoras,Nico Verdugo Blanes,8,3,7.8,1
+2018,Estructura de Programacion de Computadoras,Vania Castellanos Juarez,8,3,7.8,1
+2023,Estructuras Discretas,Wilfredo Corominas Zabala,10,1,7.4,1
+2023,Estructuras Discretas,Maria Barriga Sandoval,9,2,7.4,1
+2023,Estructuras Discretas,Jorge Jimenez Palma,9,2,7.4,1
+2023,Estructuras Discretas,Lupita de Esteban,8,3,7.4,1
+2023,Estructuras Discretas,Alberto Herrera Cortez,8,3,7.4,1
+2023,Estructuras Discretas,Kike Vicens Bou,8,3,7.4,1
+2023,Estructuras Discretas,Javier Aguirre Cruz,8,3,7.4,1
+2023,Estructuras Discretas,Ruben Arturo Hernandez Rosas,8,3,7.4,1
+2023,Estructuras Discretas,Christian Oliva Jimenez,8,3,7.4,1
+2023,Estructuras Discretas,Rafael Alejandro Ramirez Contreras,8,3,7.4,1
+2023,Estructuras Discretas,Daiara Saldana,8,3,7.4,1
+2023,Estructuras Discretas,Paulina Arino Portillo,8,3,7.4,1
+2023,Estructuras Discretas,Alexdr Nikolenko,8,3,7.4,1
+2032,Etica Profesional,Karina Matamoroz,9,1,6.45,1
+2032,Etica Profesional,Anastasia Cruz Salazar,9,1,6.45,1
+2032,Etica Profesional,Vania Castellanos Juarez,9,1,6.45,1
+2032,Etica Profesional,Dalila Sanmiguel Pedrosa,7,2,6.45,1
+2032,Etica Profesional,Diego Luz Alvares,7,2,6.45,1
+2032,Etica Profesional,Javier Cruz Rojas,7,2,6.45,1
+2032,Etica Profesional,David Romero Mendoza,7,2,6.45,1
+2032,Etica Profesional,Christian Oliva Jimenez,7,2,6.45,1
+2032,Etica Profesional,Nico Verdugo Blanes,7,2,6.45,1
+2003,Geometria Analitica,Juliana Jodar,10,1,7.354838709677419,1
+2003,Geometria Analitica,Vania Castellanos Juarez,10,1,7.354838709677419,1
+2003,Geometria Analitica,Jorge Jimenez Palma,10,1,7.354838709677419,1
+2003,Geometria Analitica,David Romero Mendoza,10,1,7.354838709677419,1
+2003,Geometria Analitica,Christian Oliva Jimenez,10,1,7.354838709677419,1
+2003,Geometria Analitica,Javier Aguirre Cruz,10,1,7.354838709677419,1
+2003,Geometria Analitica,Paulina Arino Portillo,9,2,7.354838709677419,1
+2003,Geometria Analitica,Eugenio Galan Giron,9,2,7.354838709677419,1
+2003,Geometria Analitica,Diego Luz Alvares,8,3,7.354838709677419,1
+2003,Geometria Analitica,Kike Vicens Bou,8,3,7.354838709677419,1
+2003,Geometria Analitica,Javier Cruz Rojas,8,3,7.354838709677419,1
+2003,Geometria Analitica,Rafael Alejandro Ramirez Contreras,8,3,7.354838709677419,1
+2003,Geometria Analitica,Adelina Garcia Sanchez,8,3,7.354838709677419,1
+2003,Geometria Analitica,Alberto Herrera Cortez,8,3,7.354838709677419,1
+2021,Historia de la Ingenieria,Ruben Arturo Hernandez Rosas,10,1,7.32,1
+2021,Historia de la Ingenieria,Diego Luz Alvares,10,1,7.32,1
+2021,Historia de la Ingenieria,Jorge Jimenez Palma,10,1,7.32,1
+2021,Historia de la Ingenieria,Maria Barriga Sandoval,10,1,7.32,1
+2021,Historia de la Ingenieria,Alexdr Nikolenko,9,2,7.32,1
+2021,Historia de la Ingenieria,Rosalva Vargas,9,2,7.32,1
+2021,Historia de la Ingenieria,Wilfredo Corominas Zabala,9,2,7.32,1
+2021,Historia de la Ingenieria,Paulina Arino Portillo,9,2,7.32,1
+2021,Historia de la Ingenieria,Javier Aguirre Cruz,9,2,7.32,1
+2021,Historia de la Ingenieria,Karina Matamoroz,8,3,7.32,1
+2021,Historia de la Ingenieria,Christian Oliva Jimenez,8,3,7.32,1
+2022,Ingenieria de Software,Dalila Sanmiguel Pedrosa,10,1,7.28,1
+2022,Ingenieria de Software,Jorge Jimenez Palma,10,1,7.28,1
+2022,Ingenieria de Software,Vania Castellanos Juarez,9,2,7.28,1
+2022,Ingenieria de Software,Javier Cruz Rojas,9,2,7.28,1
+2022,Ingenieria de Software,Alberto Herrera Cortez,9,2,7.28,1
+2022,Ingenieria de Software,David Romero Mendoza,9,2,7.28,1
+2022,Ingenieria de Software,Karina Matamoroz,9,2,7.28,1
+2022,Ingenieria de Software,Lupita de Esteban,8,3,7.28,1
+2022,Ingenieria de Software,Rafael Alejandro Ramirez Contreras,8,3,7.28,1
+2022,Ingenieria de Software,Alexandra Navarrete Ramirez,8,3,7.28,1
+2022,Ingenieria de Software,Rosalva Vargas,8,3,7.28,1
+2022,Ingenieria de Software,Nico Verdugo Blanes,8,3,7.28,1
+2022,Ingenieria de Software,Daiara Saldana,8,3,7.28,1
+2010,Introduccion a la Economia,Maria Barriga Sandoval,10,1,7.233333333333333,1
+2010,Introduccion a la Economia,Hugo Martinez Martinez,10,1,7.233333333333333,1
+2010,Introduccion a la Economia,Ruben Arturo Hernandez Rosas,10,1,7.233333333333333,1
+2010,Introduccion a la Economia,Daiara Saldana,10,1,7.233333333333333,1
+2010,Introduccion a la Economia,Jorge Jimenez Palma,10,1,7.233333333333333,1
+2010,Introduccion a la Economia,Paulina Arino Portillo,9,2,7.233333333333333,1
+2010,Introduccion a la Economia,Alexdr Nikolenko,9,2,7.233333333333333,1
+2010,Introduccion a la Economia,Fanny Rojas Tello,9,2,7.233333333333333,1
+2010,Introduccion a la Economia,Calisto Bolanos Bravo,9,2,7.233333333333333,1
+2010,Introduccion a la Economia,David Romero Mendoza,8,3,7.233333333333333,1
+2010,Introduccion a la Economia,Eugenio Galan Giron,8,3,7.233333333333333,1
+2010,Introduccion a la Economia,Lupita de Esteban,8,3,7.233333333333333,1
+2010,Introduccion a la Economia,Wilfredo Corominas Zabala,8,3,7.233333333333333,1
+2010,Introduccion a la Economia,Diego Luz Alvares,8,3,7.233333333333333,1
+2027,Lenguajes de Programacion,Anastasia Cruz Salazar,10,1,7.6,1
+2027,Lenguajes de Programacion,Alexdr Nikolenko,10,1,7.6,1
+2027,Lenguajes de Programacion,Nico Verdugo Blanes,10,1,7.6,1
+2027,Lenguajes de Programacion,Kike Vicens Bou,10,1,7.6,1
+2027,Lenguajes de Programacion,David Romero Mendoza,9,2,7.6,1
+2027,Lenguajes de Programacion,Fanny Rojas Tello,8,3,7.6,1
+2027,Lenguajes de Programacion,Maria Barriga Sandoval,8,3,7.6,1
+2027,Lenguajes de Programacion,Javier Aguirre Cruz,8,3,7.6,1
+2027,Lenguajes de Programacion,Daiara Saldana,8,3,7.6,1
+2027,Lenguajes de Programacion,Jorge Jimenez Palma,8,3,7.6,1
+2028,Lenguajes Formales y Automatas,Kike Vicens Bou,10,1,7.5,1
+2028,Lenguajes Formales y Automatas,Diego Luz Alvares,10,1,7.5,1
+2028,Lenguajes Formales y Automatas,Javier Aguirre Cruz,9,2,7.5,1
+2028,Lenguajes Formales y Automatas,Ruben Arturo Hernandez Rosas,9,2,7.5,1
+2028,Lenguajes Formales y Automatas,Fanny Rojas Tello,9,2,7.5,1
+2028,Lenguajes Formales y Automatas,Nico Verdugo Blanes,9,2,7.5,1
+2028,Lenguajes Formales y Automatas,Jorge Jimenez Palma,9,2,7.5,1
+2028,Lenguajes Formales y Automatas,Karina Matamoroz,8,3,7.5,1
+2028,Lenguajes Formales y Automatas,Dalila Sanmiguel Pedrosa,8,3,7.5,1
+2020,Literatura Hispanoamericana Contemporanea,Diego Luz Alvares,10,1,6.84,1
+2020,Literatura Hispanoamericana Contemporanea,Fanny Rojas Tello,9,2,6.84,1
+2020,Literatura Hispanoamericana Contemporanea,Nico Verdugo Blanes,9,2,6.84,1
+2020,Literatura Hispanoamericana Contemporanea,Alexandra Navarrete Ramirez,9,2,6.84,1
+2020,Literatura Hispanoamericana Contemporanea,Kike Vicens Bou,9,2,6.84,1
+2020,Literatura Hispanoamericana Contemporanea,Alexdr Nikolenko,8,3,6.84,1
+2020,Literatura Hispanoamericana Contemporanea,Jorge Jimenez Palma,8,3,6.84,1
+2020,Literatura Hispanoamericana Contemporanea,Lupita de Esteban,8,3,6.84,1
+2020,Literatura Hispanoamericana Contemporanea,Alberto Herrera Cortez,8,3,6.84,1
+2031,Micro Computadoras,Fanny Rojas Tello,10,1,7.1,1
+2031,Micro Computadoras,Dalila Sanmiguel Pedrosa,10,1,7.1,1
+2031,Micro Computadoras,Anastasia Cruz Salazar,10,1,7.1,1
+2031,Micro Computadoras,Christian Oliva Jimenez,9,2,7.1,1
+2031,Micro Computadoras,Ruben Arturo Hernandez Rosas,8,3,7.1,1
+2031,Micro Computadoras,David Romero Mendoza,8,3,7.1,1
+2031,Micro Computadoras,Kike Vicens Bou,8,3,7.1,1
+2031,Micro Computadoras,Alberto Herrera Cortez,8,3,7.1,1
+2031,Micro Computadoras,Javier Cruz Rojas,8,3,7.1,1
+2016,Probabilidad y Estadistica,Alexandra Navarrete Ramirez,10,1,7.84,1
+2016,Probabilidad y Estadistica,Paulina Arino Portillo,10,1,7.84,1
+2016,Probabilidad y Estadistica,Daiara Saldana,10,1,7.84,1
+2016,Probabilidad y Estadistica,Anastasia Cruz Salazar,10,1,7.84,1
+2016,Probabilidad y Estadistica,Dalila Sanmiguel Pedrosa,10,1,7.84,1
+2016,Probabilidad y Estadistica,Carlos Juarez David,9,2,7.84,1
+2016,Probabilidad y Estadistica,Fanny Rojas Tello,9,2,7.84,1
+2016,Probabilidad y Estadistica,David Romero Mendoza,9,2,7.84,1
+2016,Probabilidad y Estadistica,Diego Luz Alvares,9,2,7.84,1
+2016,Probabilidad y Estadistica,Alberto Herrera Cortez,9,2,7.84,1
+2016,Probabilidad y Estadistica,Rafael Alejandro Ramirez Contreras,8,3,7.84,1
+2016,Probabilidad y Estadistica,Maria Barriga Sandoval,8,3,7.84,1
+2016,Probabilidad y Estadistica,Ruben Arturo Hernandez Rosas,8,3,7.84,1
+2016,Probabilidad y Estadistica,Rosalva Vargas,8,3,7.84,1
+2016,Probabilidad y Estadistica,Christian Oliva Jimenez,8,3,7.84,1
+2016,Probabilidad y Estadistica,Wilfredo Corominas Zabala,8,3,7.84,1
+2015,Programacion Avanzada,Alexandra Navarrete Ramirez,10,1,7.928571428571429,1
+2015,Programacion Avanzada,Ruben Arturo Hernandez Rosas,10,1,7.928571428571429,1
+2015,Programacion Avanzada,Daiara Saldana,10,1,7.928571428571429,1
+2015,Programacion Avanzada,Vania Castellanos Juarez,10,1,7.928571428571429,1
+2015,Programacion Avanzada,Kike Vicens Bou,10,1,7.928571428571429,1
+2015,Programacion Avanzada,Alexdr Nikolenko,10,1,7.928571428571429,1
+2015,Programacion Avanzada,Jorge Jimenez Palma,10,1,7.928571428571429,1
+2015,Programacion Avanzada,Eugenio Galan Giron,10,1,7.928571428571429,1
+2015,Programacion Avanzada,Hugo Martinez Martinez,10,1,7.928571428571429,1
+2015,Programacion Avanzada,Calisto Bolanos Bravo,9,2,7.928571428571429,1
+2015,Programacion Avanzada,Rosalva Vargas,9,2,7.928571428571429,1
+2015,Programacion Avanzada,Paulina Arino Portillo,9,2,7.928571428571429,1
+2015,Programacion Avanzada,Javier Aguirre Cruz,9,2,7.928571428571429,1
+2015,Programacion Avanzada,Karina Matamoroz,8,3,7.928571428571429,1
+2015,Programacion Avanzada,Wilfredo Corominas Zabala,8,3,7.928571428571429,1
+2015,Programacion Avanzada,David Romero Mendoza,8,3,7.928571428571429,1
+2015,Programacion Avanzada,Rafael Alejandro Ramirez Contreras,8,3,7.928571428571429,1
+2004,Quimica,Wilfredo Corominas Zabala,10,1,7.903225806451613,1
+2004,Quimica,Adelina Garcia Sanchez,10,1,7.903225806451613,1
+2004,Quimica,Javier Aguirre Cruz,10,1,7.903225806451613,1
+2004,Quimica,Ruben Arturo Hernandez Rosas,10,1,7.903225806451613,1
+2004,Quimica,Javier Cruz Rojas,10,1,7.903225806451613,1
+2004,Quimica,Daiara Saldana,10,1,7.903225806451613,1
+2004,Quimica,David Romero Mendoza,10,1,7.903225806451613,1
+2004,Quimica,Rafael Alejandro Ramirez Contreras,10,1,7.903225806451613,1
+2004,Quimica,Vania Castellanos Juarez,9,2,7.903225806451613,1
+2004,Quimica,Dalila Sanmiguel Pedrosa,9,2,7.903225806451613,1
+2004,Quimica,Lupita de Esteban,9,2,7.903225806451613,1
+2004,Quimica,Carlos Juarez David,9,2,7.903225806451613,1
+2004,Quimica,Nico Verdugo Blanes,9,2,7.903225806451613,1
+2004,Quimica,Rosalva Vargas,8,3,7.903225806451613,1
+2004,Quimica,Christian Oliva Jimenez,8,3,7.903225806451613,1
+2004,Quimica,Eugenio Galan Giron,8,3,7.903225806451613,1
+2004,Quimica,Alexandra Navarrete Ramirez,8,3,7.903225806451613,1
+2004,Quimica,Karina Matamoroz,8,3,7.903225806451613,1
+2036,Redes de Datos,Dalila Sanmiguel Pedrosa,10,1,7.461538461538462,1
+2036,Redes de Datos,Anastasia Cruz Salazar,9,2,7.461538461538462,1
+2036,Redes de Datos,Rosalva Vargas,9,2,7.461538461538462,1
+2036,Redes de Datos,Alberto Herrera Cortez,9,2,7.461538461538462,1
+2036,Redes de Datos,Vania Castellanos Juarez,9,2,7.461538461538462,1
+2036,Redes de Datos,Karina Matamoroz,8,3,7.461538461538462,1
+2030,Sistemas de Comunicacion,Javier Aguirre Cruz,10,1,7.15,1
+2030,Sistemas de Comunicacion,Dalila Sanmiguel Pedrosa,10,1,7.15,1
+2030,Sistemas de Comunicacion,David Romero Mendoza,10,1,7.15,1
+2030,Sistemas de Comunicacion,Kike Vicens Bou,9,2,7.15,1
+2030,Sistemas de Comunicacion,Nico Verdugo Blanes,8,3,7.15,1
+2030,Sistemas de Comunicacion,Diego Luz Alvares,8,3,7.15,1
+2030,Sistemas de Comunicacion,Alexdr Nikolenko,8,3,7.15,1
+2030,Sistemas de Comunicacion,Maria Barriga Sandoval,8,3,7.15,1
+2030,Sistemas de Comunicacion,Wilfredo Corominas Zabala,8,3,7.15,1
+2024,Sistemas Operativos,Rafael Alejandro Ramirez Contreras,10,1,7.44,1
+2024,Sistemas Operativos,Carlos Juarez David,10,1,7.44,1
+2024,Sistemas Operativos,Nico Verdugo Blanes,10,1,7.44,1
+2024,Sistemas Operativos,Maria Barriga Sandoval,9,2,7.44,1
+2024,Sistemas Operativos,Paulina Arino Portillo,9,2,7.44,1
+2024,Sistemas Operativos,Fanny Rojas Tello,9,2,7.44,1
+2024,Sistemas Operativos,Vania Castellanos Juarez,9,2,7.44,1
+2024,Sistemas Operativos,Dalila Sanmiguel Pedrosa,9,2,7.44,1
+2024,Sistemas Operativos,Alexdr Nikolenko,8,3,7.44,1
+2024,Sistemas Operativos,Anastasia Cruz Salazar,8,3,7.44,1
+2024,Sistemas Operativos,Javier Aguirre Cruz,8,3,7.44,1
+2024,Sistemas Operativos,Alexandra Navarrete Ramirez,8,3,7.44,1
+2014,Termodinamica,Vania Castellanos Juarez,10,1,7.035714285714286,1
+2014,Termodinamica,Maria Barriga Sandoval,10,1,7.035714285714286,1
+2014,Termodinamica,Rosalva Vargas,10,1,7.035714285714286,1
+2014,Termodinamica,Nico Verdugo Blanes,9,2,7.035714285714286,1
+2014,Termodinamica,Calisto Bolanos Bravo,9,2,7.035714285714286,1
+2014,Termodinamica,Paulina Arino Portillo,9,2,7.035714285714286,1
+2014,Termodinamica,Kike Vicens Bou,9,2,7.035714285714286,1
+2014,Termodinamica,Karina Matamoroz,8,3,7.035714285714286,1
+2014,Termodinamica,David Romero Mendoza,8,3,7.035714285714286,1
+2014,Termodinamica,Diego Luz Alvares,8,3,7.035714285714286,1
